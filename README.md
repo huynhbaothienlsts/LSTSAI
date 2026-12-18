@@ -5,7 +5,7 @@ Website tự học và hỗ trợ giảng dạy chương trình **LSTS AI Litera
 ## Phạm vi hiện có
 
 - 7 khối, 42 chuyên đề, 84 tiết học và 210 câu tự luyện.
-- 9 khu vực: Trang đầu, Lộ trình, Khóa học, Phòng thực hành, Thử thách, AI có trách nhiệm, Thuật ngữ, Sản phẩm và Học liệu.
+- 9 khu vực: Trang chủ, Lộ trình, Khóa học, Phòng thực hành, Thử thách, AI có trách nhiệm, Thuật ngữ, Sản phẩm và Học liệu.
 - 11 mô phỏng chạy hoàn toàn trên thiết bị, không gửi dữ liệu lên mạng.
 - 42 phiếu A4, 42 bản HTML ngoại tuyến, 42 tệp CSV giả lập và 7 mẫu dự án tự biên soạn.
 - 126 liên kết Canvas có ID ổn định.
