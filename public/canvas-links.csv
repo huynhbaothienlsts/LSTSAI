@@ -1,0 +1,127 @@
+﻿id,kind,grade,module,title,duration,path
+G06-M01,module,6,G06-M01,"AI và đời sống",90,#/module/G06-M01
+G06-T01,lesson,6,G06-M01,"Phân biệt máy tính bỏ túi và trợ lí ảo; xác định ai tạo ra AI",45,#/lesson/G06-T01
+G06-T02,lesson,6,G06-M01,"Nhận diện AI trong dịch thuật, bản đồ và đề xuất video; nêu ảnh hưởng với gia đình",45,#/lesson/G06-T02
+G06-M02,module,6,G06-M02,"Nguyên lí AI",90,#/module/G06-M02
+G06-T03,lesson,6,G06-M02,"Phân loại thẻ ảnh để hiểu dữ liệu và thuật toán",45,#/lesson/G06-T03
+G06-T04,lesson,6,G06-M02,"Mô tả cách trợ lí nhận giọng nói, xử lí và trả lời; chỉ ra bước có thể sai",45,#/lesson/G06-T04
+G06-M03,module,6,G06-M03,"Hỗ trợ học tập",90,#/module/G06-M03
+G06-T05,lesson,6,G06-M03,"Nhờ AI giải thích một hiện tượng khoa học dưới hướng dẫn của giáo viên",45,#/lesson/G06-T05
+G06-T06,lesson,6,G06-M03,"So sánh hai cách đặt câu hỏi; diễn đạt lại điều đã học bằng lời của mình",45,#/lesson/G06-T06
+G06-M04,module,6,G06-M04,"Kiểm chứng",90,#/module/G06-M04
+G06-T07,lesson,6,G06-M04,"Tìm một lỗi trong câu trả lời mẫu",45,#/lesson/G06-T07
+G06-T08,lesson,6,G06-M04,"Đối chiếu sách giáo khoa, quyết định giữ hay sửa thông tin và nêu lí do",45,#/lesson/G06-T08
+G06-M05,module,6,G06-M05,"Trách nhiệm",90,#/module/G06-M05
+G06-T09,lesson,6,G06-M05,"Phân loại dữ liệu cá nhân; thảo luận hậu quả khi chia sẻ ảnh và giọng nói",45,#/lesson/G06-T09
+G06-T10,lesson,6,G06-M05,"Đặt câu hỏi về an toàn công cụ; phân biệt gợi ý học tập với làm bài hộ",45,#/lesson/G06-T10
+G06-M06,module,6,G06-M06,"Tổng hợp",90,#/module/G06-M06
+G06-T11,lesson,6,G06-M06,"Thiết kế cẩm nang theo nhóm",45,#/lesson/G06-T11
+G06-T12,lesson,6,G06-M06,"Trưng bày, nhận phản hồi, sửa một nội dung và tự đánh giá",45,#/lesson/G06-T12
+G07-M01,module,7,G07-M01,"AI và đời sống",90,#/module/G07-M01
+G07-T01,lesson,7,G07-M01,"Phân biệt tác vụ có thể tự động hóa và quyết định cần con người",45,#/lesson/G07-T01
+G07-T02,lesson,7,G07-M01,"Thảo luận hậu quả nếu AI tự chọn đội tuyển mà thiếu người xác thực",45,#/lesson/G07-T02
+G07-M02,module,7,G07-M02,"Nguyên lí AI",90,#/module/G07-M02
+G07-T03,lesson,7,G07-M02,"Gán nhãn ảnh đồ vật và sắp xếp các bước huấn luyện",45,#/lesson/G07-T03
+G07-T04,lesson,7,G07-M02,"So sánh học từ ví dụ có nhãn và tự tìm nhóm có đặc điểm giống nhau",45,#/lesson/G07-T04
+G07-M03,module,7,G07-M03,"Hỗ trợ học tập",90,#/module/G07-M03
+G07-T05,lesson,7,G07-M03,"Đề xuất câu hỏi ôn tập từ tài liệu giáo viên cung cấp",45,#/lesson/G07-T05
+G07-T06,lesson,7,G07-M03,"Quan sát mô hình mẫu nhận dạng đồ vật; mô tả cách máy học và thử lại",45,#/lesson/G07-T06
+G07-M04,module,7,G07-M04,"Kiểm chứng",90,#/module/G07-M04
+G07-T07,lesson,7,G07-M04,"Đọc kết quả trên ảnh mới, tìm trường hợp sai",45,#/lesson/G07-T07
+G07-T08,lesson,7,G07-M04,"So sánh hai bộ dữ liệu về độ đa dạng, giải thích nguy cơ bất công",45,#/lesson/G07-T08
+G07-M05,module,7,G07-M05,"Trách nhiệm",90,#/module/G07-M05
+G07-T09,lesson,7,G07-M05,"Phân tích tác hại của ứng dụng thiếu quy định bảo vệ người dùng",45,#/lesson/G07-T09
+G07-T10,lesson,7,G07-M05,"Xây dựng tiêu chí chọn ứng dụng, cách báo lỗi và cam kết khai báo AI",45,#/lesson/G07-T10
+G07-M06,module,7,G07-M06,"Tổng hợp",90,#/module/G07-M06
+G07-T11,lesson,7,G07-M06,"Lập kế hoạch cho trợ lí thư viện hoặc công cụ phân loại rác",45,#/lesson/G07-T11
+G07-T12,lesson,7,G07-M06,"Trình bày, nhận góp ý và điều chỉnh phạm vi dự án",45,#/lesson/G07-T12
+G08-M01,module,8,G08-M01,"AI và đời sống",90,#/module/G08-M01
+G08-T01,lesson,8,G08-M01,"Nhận diện nguy cơ lệ thuộc AI và công việc cần sự đồng cảm",45,#/lesson/G08-T01
+G08-T02,lesson,8,G08-M01,"Mô phỏng cách lịch sử tương tác ảnh hưởng nội dung được đề xuất",45,#/lesson/G08-T02
+G08-M02,module,8,G08-M02,"Nguyên lí AI",90,#/module/G08-M02
+G08-T03,lesson,8,G08-M02,"Mô tả cách AI đọc văn bản, nghe và nhận dạng ảnh",45,#/lesson/G08-T03
+G08-T04,lesson,8,G08-M02,"Phân tích cùng một biểu cảm trong các ngữ cảnh khác nhau; nhận xét giới hạn suy đoán",45,#/lesson/G08-T04
+G08-M03,module,8,G08-M03,"Hỗ trợ học tập",90,#/module/G08-M03
+G08-T05,lesson,8,G08-M03,"Đặt yêu cầu cho trợ lí học đường với bối cảnh rõ ràng",45,#/lesson/G08-T05
+G08-T06,lesson,8,G08-M03,"Viết hội thoại chatbot có nhánh chuyển sang giáo viên khi thiếu thông tin",45,#/lesson/G08-T06
+G08-M04,module,8,G08-M04,"Kiểm chứng",90,#/module/G08-M04
+G08-T07,lesson,8,G08-M04,"Kiểm tra một trích dẫn có vẻ hợp lí nhưng không tìm thấy nguồn",45,#/lesson/G08-T07
+G08-T08,lesson,8,G08-M04,"Đối chiếu thông báo, âm thanh và ảnh với kênh chính thức",45,#/lesson/G08-T08
+G08-M05,module,8,G08-M05,"Trách nhiệm",90,#/module/G08-M05
+G08-T09,lesson,8,G08-M05,"Phân loại rủi ro riêng tư, thiên vị và giả mạo; xác định dấu hiệu bị theo dõi",45,#/lesson/G08-T09
+G08-T10,lesson,8,G08-M05,"Phân vai nhà phát triển, nhà cung cấp và người dùng; bảo vệ bản quyền và khai báo",45,#/lesson/G08-T10
+G08-M06,module,8,G08-M06,"Tổng hợp",90,#/module/G08-M06
+G08-T11,lesson,8,G08-M06,"Điều tra một thông báo học đường giả định theo nhóm",45,#/lesson/G08-T11
+G08-T12,lesson,8,G08-M06,"Trình bày chứng cứ và lựa chọn báo cáo, đính chính hoặc dừng chia sẻ",45,#/lesson/G08-T12
+G09-M01,module,9,G09-M01,"AI và đời sống",90,#/module/G09-M01
+G09-T01,lesson,9,G09-M01,"Tranh luận về lợi ích và thách thức của AI với xã hội",45,#/lesson/G09-T01
+G09-T02,lesson,9,G09-M01,"Chọn một nghề quan tâm; nêu thay đổi dự kiến và mục tiêu rèn kĩ năng",45,#/lesson/G09-T02
+G09-M02,module,9,G09-M02,"Nguyên lí AI",90,#/module/G09-M02
+G09-T03,lesson,9,G09-M02,"So sánh Arduino bật đèn theo ngưỡng với mô hình học từ dữ liệu",45,#/lesson/G09-T03
+G09-T04,lesson,9,G09-M02,"Đề xuất cách xử lí dữ liệu thiếu, trùng, sai nhãn hoặc thiếu đại diện",45,#/lesson/G09-T04
+G09-M03,module,9,G09-M03,"Hỗ trợ học tập",90,#/module/G09-M03
+G09-T05,lesson,9,G09-M03,"Phát hiện nhu cầu tại lớp học, vườn trường hoặc phòng chế tạo",45,#/lesson/G09-T05
+G09-T06,lesson,9,G09-M03,"Dùng gợi ý AI để so sánh ý tưởng, lựa chọn hướng giải quyết",45,#/lesson/G09-T06
+G09-M04,module,9,G09-M04,"Kiểm chứng",90,#/module/G09-M04
+G09-T07,lesson,9,G09-M04,"Đọc bảng kết quả thử trên dữ liệu mới và đếm số lần đúng, sai",45,#/lesson/G09-T07
+G09-T08,lesson,9,G09-M04,"So sánh sai số giữa các nhóm; đề xuất thu thập dữ liệu công bằng hơn",45,#/lesson/G09-T08
+G09-M05,module,9,G09-M05,"Trách nhiệm",90,#/module/G09-M05
+G09-T09,lesson,9,G09-M05,"Xác minh nội dung giả mạo qua nguồn độc lập và chọn cách phản hồi",45,#/lesson/G09-T09
+G09-T10,lesson,9,G09-M05,"Xác định trách nhiệm người đồng sáng tạo, quyền tác giả và giám sát cộng đồng",45,#/lesson/G09-T10
+G09-M06,module,9,G09-M06,"Tổng hợp",90,#/module/G09-M06
+G09-T11,lesson,9,G09-M06,"Hoàn thiện bản thiết kế giải pháp",45,#/lesson/G09-T11
+G09-T12,lesson,9,G09-M06,"Phản biện chéo, chỉnh sửa một điểm yếu và giải thích vai trò con người",45,#/lesson/G09-T12
+G10-M01,module,10,G10-M01,"AI và đời sống",90,#/module/G10-M01
+G10-T01,lesson,10,G10-M01,"Khảo sát ứng dụng AI trong học tập và một lĩnh vực tại Việt Nam",45,#/lesson/G10-T01
+G10-T02,lesson,10,G10-M01,"Phân biệt công cụ tạo sinh, phân loại và dự đoán qua nhiệm vụ cụ thể",45,#/lesson/G10-T02
+G10-M02,module,10,G10-M02,"Nguyên lí AI",90,#/module/G10-M02
+G10-T03,lesson,10,G10-M02,"Ghép các thành phần của hệ thống với mục tiêu trợ lí học tập",45,#/lesson/G10-T03
+G10-T04,lesson,10,G10-M02,"So sánh kết quả từ hai nguồn dữ liệu có chất lượng khác nhau",45,#/lesson/G10-T04
+G10-M03,module,10,G10-M03,"Hỗ trợ học tập",90,#/module/G10-M03
+G10-T05,lesson,10,G10-M03,"Viết câu lệnh nêu mục tiêu, ngữ cảnh, ràng buộc và định dạng",45,#/lesson/G10-T05
+G10-T06,lesson,10,G10-M03,"Thử và sửa câu lệnh cho một nhiệm vụ học tập; giải thích thay đổi",45,#/lesson/G10-T06
+G10-M04,module,10,G10-M04,"Kiểm chứng",90,#/module/G10-M04
+G10-T07,lesson,10,G10-M04,"Đối chiếu số liệu và trích dẫn trong báo cáo mẫu với tài liệu gốc",45,#/lesson/G10-T07
+G10-T08,lesson,10,G10-M04,"Biên tập báo cáo, ghi rõ gợi ý được chấp nhận hoặc loại bỏ",45,#/lesson/G10-T08
+G10-M05,module,10,G10-M05,"Trách nhiệm",90,#/module/G10-M05
+G10-T09,lesson,10,G10-M05,"Nhận diện quy định của trường và luật liên quan qua sự cố dữ liệu, bản quyền",45,#/lesson/G10-T09
+G10-T10,lesson,10,G10-M05,"Xác định điểm con người cần can thiệp khi hệ thống thiên vị hoặc thiếu minh bạch",45,#/lesson/G10-T10
+G10-M06,module,10,G10-M06,"Tổng hợp",90,#/module/G10-M06
+G10-T11,lesson,10,G10-M06,"Thiết kế sơ đồ trợ lí học tập có bước kiểm chứng",45,#/lesson/G10-T11
+G10-T12,lesson,10,G10-M06,"Phân tích lỗi, đề xuất cải tiến và bảo vệ quyết định của nhóm",45,#/lesson/G10-T12
+G11-M01,module,11,G11-M01,"AI và đời sống",90,#/module/G11-M01
+G11-T01,lesson,11,G11-M01,"Phân tích cách AI hỗ trợ nghiên cứu và bước cần người kiểm soát",45,#/lesson/G11-T01
+G11-T02,lesson,11,G11-M01,"Đánh giá một ứng dụng theo lợi ích xã hội, công bằng và tài nguyên tiêu thụ",45,#/lesson/G11-T02
+G11-M02,module,11,G11-M02,"Nguyên lí AI",90,#/module/G11-M02
+G11-T03,lesson,11,G11-M02,"Mô tả chatbot, NLP, thị giác máy tính, cảm biến và mạng nơ-ron",45,#/lesson/G11-T03
+G11-T04,lesson,11,G11-M02,"Phân biệt phân lớp và phân cụm bằng ví dụ dữ liệu thư viện",45,#/lesson/G11-T04
+G11-M03,module,11,G11-M03,"Hỗ trợ học tập",90,#/module/G11-M03
+G11-T05,lesson,11,G11-M03,"Nhận diện cách chia nhỏ nhiệm vụ và ràng buộc định dạng trong câu lệnh",45,#/lesson/G11-T05
+G11-T06,lesson,11,G11-M03,"Xác định câu hỏi nghiên cứu, nguồn dữ liệu và tính năng trợ lí",45,#/lesson/G11-T06
+G11-M04,module,11,G11-M04,"Kiểm chứng",90,#/module/G11-M04
+G11-T07,lesson,11,G11-M04,"Kiểm tra công thức và số liệu AI gợi ý bằng Excel",45,#/lesson/G11-T07
+G11-T08,lesson,11,G11-M04,"Đối chiếu biểu đồ với bảng gốc, bác bỏ kết luận thiếu căn cứ",45,#/lesson/G11-T08
+G11-M05,module,11,G11-M05,"Trách nhiệm",90,#/module/G11-M05
+G11-T09,lesson,11,G11-M05,"Xử lí tình huống về quyền được biết, đồng ý và yêu cầu xóa dữ liệu",45,#/lesson/G11-T09
+G11-T10,lesson,11,G11-M05,"Phân loại sự cố, rà soát đạo văn, trích dẫn và khai báo hỗ trợ",45,#/lesson/G11-T10
+G11-M06,module,11,G11-M06,"Tổng hợp",90,#/module/G11-M06
+G11-T11,lesson,11,G11-M06,"Phân tích dữ liệu giả lập về năng lượng hoặc thói quen đọc sách",45,#/lesson/G11-T11
+G11-T12,lesson,11,G11-M06,"Trình bày kết luận; giải thích quan hệ giữa dữ liệu, công cụ và quyết định",45,#/lesson/G11-T12
+G12-M01,module,12,G12-M01,"AI và đời sống",90,#/module/G12-M01
+G12-T01,lesson,12,G12-M01,"Phân tích tác động của AI lên nghề nghiệp dự kiến",45,#/lesson/G12-T01
+G12-T02,lesson,12,G12-M01,"Tranh luận về trách nhiệm công dân khi quyết định AI ảnh hưởng cộng đồng",45,#/lesson/G12-T02
+G12-M02,module,12,G12-M02,"Nguyên lí AI",90,#/module/G12-M02
+G12-T03,lesson,12,G12-M02,"Xác định người kiểm soát từng giai đoạn trong vòng đời hệ thống",45,#/lesson/G12-T03
+G12-T04,lesson,12,G12-M02,"Nhận diện công cụ miễn phí hoặc mã nguồn mở qua hồ sơ mẫu",45,#/lesson/G12-T04
+G12-M03,module,12,G12-M03,"Hỗ trợ học tập",90,#/module/G12-M03
+G12-T05,lesson,12,G12-M03,"Chọn nhu cầu cộng đồng, đề xuất công cụ cho từng nhiệm vụ",45,#/lesson/G12-T05
+G12-T06,lesson,12,G12-M03,"So sánh hai phương án theo hiệu quả, khả năng tiếp cận và nguồn lực",45,#/lesson/G12-T06
+G12-M04,module,12,G12-M04,"Kiểm chứng",90,#/module/G12-M04
+G12-T07,lesson,12,G12-M04,"Nêu cách đánh giá hiệu quả dựa trên kết quả thử nghiệm đã cho",45,#/lesson/G12-T07
+G12-T08,lesson,12,G12-M04,"Xếp mức rủi ro theo khả năng xảy ra và tác động; đề xuất điểm dừng",45,#/lesson/G12-T08
+G12-M05,module,12,G12-M05,"Trách nhiệm",90,#/module/G12-M05
+G12-T09,lesson,12,G12-M05,"Đối chiếu trách nhiệm giải trình với trích đoạn tài liệu đã duyệt",45,#/lesson/G12-T09
+G12-T10,lesson,12,G12-M05,"Phân vai phát triển, kiểm thử, vận hành, sử dụng; góp ý quy tắc quản lí AI",45,#/lesson/G12-T10
+G12-M06,module,12,G12-M06,"Tổng hợp",90,#/module/G12-M06
+G12-T11,lesson,12,G12-M06,"Hoàn thiện đề xuất AI hỗ trợ thích ứng ngập đô thị hoặc nhu cầu cộng đồng",45,#/lesson/G12-T11
+G12-T12,lesson,12,G12-M06,"Bảo vệ phương án, tiếp nhận phản biện và điều chỉnh điều kiện vận hành",45,#/lesson/G12-T12

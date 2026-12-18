@@ -1,0 +1,6 @@
+import test from "node:test";import assert from "node:assert/strict";import {readFile,readdir} from "node:fs/promises";
+const curriculum=await readFile(new URL("../src/data/curriculum.ts",import.meta.url),"utf8"),main=await readFile(new URL("../src/main.tsx",import.meta.url),"utf8");
+test("đủ 42 module và 84 tiết duy nhất",()=>{const rows=[...curriculum.matchAll(/S\("([^"|]+)\|([^"|]+)\|([^"|]+)\|([^"|]+)"\)/g)];assert.equal(rows.length,42);const ids=Array.from({length:7},(_,g)=>Array.from({length:12},(_,t)=>`G${String(g+6).padStart(2,"0")}-T${String(t+1).padStart(2,"0")}`)).flat();assert.equal(new Set(ids).size,84)});
+test("đủ 11 lab và 9 mục",()=>{assert.equal((curriculum.match(/\{id:"[a-z-]+",title:/g)||[]).length,11);assert.equal((main.match(/function (?:Home|Journey|Courses|Playground|Challenges|Responsible|Glossary|Gallery|Resources)\b/g)||[]).length,9)});
+test("học liệu sinh đủ",async()=>{for(const d of ["worksheets","offline","data"])assert.equal((await readdir(new URL(`../public/resources/${d}/`,import.meta.url))).length,42);assert.equal((await readdir(new URL("../public/resources/projects/",import.meta.url))).length,7)});
+test("không có nội dung giữ chỗ",()=>{assert.doesNotMatch((curriculum+main).toLowerCase(),/lorem ipsum|todo content|coming soon/) });

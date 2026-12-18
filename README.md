@@ -1,25 +1,58 @@
-# AI Curriculum Teacher Studio
+# LSTS AI Academy
 
-Website tương tác hỗ trợ giáo viên triển khai chương trình giáo dục AI từ Khối 6 đến Khối 12, mỗi khối 12 tiết. Nội dung được chuyển thể từ tài liệu `LSTS_AI_Literacy_Responsible_Innovation_Program_Grades_6_12_v1.1.docx`.
+Website tự học và hỗ trợ giảng dạy chương trình **LSTS AI Literacy & Responsible Innovation** cho học sinh khối 6–12, năm học mặc định 2026–2027.
 
-## Chức năng
+## Phạm vi hiện có
 
-- 84 tiết học thuộc 7 khối, chia theo 4 module.
-- Chọn khối, tìm kiếm bài học và đánh dấu tiến độ trên thiết bị.
-- Kế hoạch 45 phút theo bốn hoạt động, có chế độ in.
-- Phòng thực hành Teachable Machine dành cho Khối 7.
-- Khung đánh giá 5 tiêu chí, mỗi tiêu chí 20%.
-- Giao diện thích ứng máy tính, máy tính bảng và điện thoại.
+- 7 khối, 42 chuyên đề, 84 tiết học và 210 câu tự luyện.
+- 9 khu vực: Trang đầu, Lộ trình, Khóa học, Phòng thực hành, Thử thách, AI có trách nhiệm, Thuật ngữ, Sản phẩm và Học liệu.
+- 11 mô phỏng chạy hoàn toàn trên thiết bị, không gửi dữ liệu lên mạng.
+- 42 phiếu A4, 42 bản HTML ngoại tuyến, 42 tệp CSV giả lập và 7 mẫu dự án tự biên soạn.
+- 126 liên kết Canvas có ID ổn định.
 
-## Chạy trên máy cá nhân
+## Chạy trên máy
 
-Mở trực tiếp tệp `index.html` bằng trình duyệt. Phiên bản tĩnh không cần cài đặt hoặc biên dịch.
+Yêu cầu Node.js 22 trở lên.
 
-## Đưa lên GitHub Pages
+```text
+npm ci
+npm run dev
+```
 
-1. Tạo repository mới trên GitHub và đẩy toàn bộ thư mục này lên nhánh `main`.
-2. Trong repository, mở **Settings → Pages**.
-3. Tại **Build and deployment → Source**, chọn **GitHub Actions**.
-4. Workflow có sẵn sẽ tự đóng gói và xuất bản website sau mỗi lần cập nhật nhánh `main`.
+Kiểm tra và tạo bản production:
 
-Nếu website được đặt tại repository dạng `https://username.github.io/ten-repo`, thêm `basePath: "/ten-repo"` và `assetPrefix: "/ten-repo/"` vào `next.config.ts` trước khi xuất bản.
+```text
+npm test
+npm run build
+npm run preview
+```
+
+## Cập nhật nội dung
+
+- Cấu hình trường: `src/config.ts`.
+- Khung 42 module và 84 tiết: `src/data/curriculum.ts`.
+- Thuật ngữ: `src/data/glossary.ts`.
+- Thuật toán và giao diện lab: `src/components/Labs.tsx`.
+- `npm run generate` sinh lại phiếu, bản ngoại tuyến, CSV và `public/canvas-links.csv` từ nguồn nội dung.
+- Giữ nguyên ID dạng `G06-M01`, `G06-T01` khi sửa tên để liên kết Canvas không thay đổi.
+
+## Canvas LMS
+
+1. Dùng `public/canvas-links.csv`, hoặc tạo URL đầy đủ bằng:
+   `npm run canvas:links -- https://username.github.io/repository`
+2. Trong Canvas, thêm **External URL**, dán URL tương ứng và ưu tiên **Load in a new tab**.
+3. Canvas là nơi giao/nộp bài và ghi kết quả chính thức; website chỉ lưu tiến độ tự luyện trên thiết bị khi người dùng chủ động bật.
+
+## GitHub Pages — chỉ triển khai thủ công
+
+1. Push mã nguồn sau khi được nhà trường phê duyệt.
+2. Trong Settings → Pages, chọn **GitHub Actions**.
+3. Mở Actions → **Build and deploy LSTS AI Academy** → **Run workflow**.
+4. Workflow chạy `npm ci`, test, kiểm tra nội dung, typecheck và build trước khi công bố.
+5. Kiểm tra trang đầu và một liên kết sâu dạng `/#/lesson/G06-T01`.
+
+Không có sự kiện tự deploy khi push. Muốn khôi phục, checkout commit đã duyệt trước đó, build lại và chạy workflow thủ công.
+
+## Quyền riêng tư
+
+Không có analytics, quảng cáo, đăng nhập, webcam, micro hoặc API AI. Chế độ khách là mặc định. Khi bật lưu cục bộ, website chỉ lưu ID tiến độ, XP và tùy chọn; không lưu tên hay nội dung nhập tự do.
